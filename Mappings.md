@@ -2,7 +2,7 @@ Some example mappings in Lua.
 
 ## Using `vim.keymap.set()`
 
-Mapping with `vim.keymap.set()` is a recommended way, especially if you don't need to call `setup()` for a different reason.
+Mapping with `vim.keymap.set()` (Neovim **0.7+**) is a recommended way, especially if you don't need to call `setup()` for a different reason.
 
 ```lua
 local function jump_next()
