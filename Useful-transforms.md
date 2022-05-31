@@ -22,7 +22,7 @@ function! ToSnakeCase(value) abort
 endfunction
 ```
 
-If can also use Lua instead of Vimscript, as long as you create a global function and use `=v:lua.ToSnakeCase(...)`. Something like this should do the trick:
+Lua can also be used instead of Vimscript, as long as you create a global function and use `=v:lua.ToSnakeCase(...)`. Something like this should do the trick:
 
 ```lua
 function ToSnakeCase(value)
