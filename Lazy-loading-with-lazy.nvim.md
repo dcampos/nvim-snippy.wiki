@@ -5,8 +5,6 @@ change the keys parameter accordingly.
 ```lua
 {
     'dcampos/nvim-snippy',
-    dev = false,
-    enabled = true,
     keys = {
         { '<Tab>', mode = { 'i', 'x' } },
         { 'g<Tab>' },
