@@ -1,4 +1,4 @@
-It is possible to load nvim-snippy lazily with lazy.nvim. The config below
+It is possible to load nvim-snippy lazily with [lazy.nvim](https://github.com/folke/lazy.nvim). The config below
 loads Snippy based on keybindings, filetypes and commands. If you use different mappings,
 change the keys parameter accordingly.
 
