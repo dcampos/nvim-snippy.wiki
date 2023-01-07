@@ -18,3 +18,5 @@ Remember to install [plenary.nvim](https://github.com/nvim-lua/plenary.nvim) bef
         lazy = true,
     },
 ```
+
+The log is saved to `$XDG_CACHE_HOME/nvim/snippy.log` (on Linux, normally `~/.cache/nvim/snippy.log`).
