@@ -7,7 +7,7 @@ change the keys parameter accordingly.
     'dcampos/nvim-snippy',
     keys = {
         { '<Tab>', mode = { 'i', 'x' } },
-        { 'g<Tab>' },
+        'g<Tab>',
     },
     ft = { 'snippet', 'snippets' },
     cmd = { 'SnippyEdit', 'SnippyReload' },
