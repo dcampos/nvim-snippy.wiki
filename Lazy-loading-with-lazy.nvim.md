@@ -11,7 +11,7 @@ change the keys parameter accordingly.
     },
     ft = 'snippets',
     cmd = { 'SnippyEdit', 'SnippyReload' },
-    config = {
+    opts = {
         -- Your config params go here...
         -- Snippy doesn't require any configuration by default,
         -- so you can remove the `config = {}` part entirely.
