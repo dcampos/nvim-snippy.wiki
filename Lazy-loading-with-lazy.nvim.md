@@ -9,7 +9,7 @@ change the keys parameter accordingly.
         { '<Tab>', mode = { 'i', 'x' } },
         'g<Tab>',
     },
-    ft = { 'snippet', 'snippets' },
+    ft = 'snippets',
     cmd = { 'SnippyEdit', 'SnippyReload' },
     config = {
         -- Your config params go here...
