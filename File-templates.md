@@ -31,14 +31,6 @@ local function expand_template(tpl_file)
     return snippy.expand_snippet(snip, '')
 end
 
-local function highlighter(value)
-    local _, to = value:find('*]')
-    return {
-        { 1, to + 1, 'Question' },
-        { to + 1, #value + 1, 'String' }
-    }
-end
-
 local function expand()
     local templates = list_templates()
     if #templates == 0 then
