@@ -3,3 +3,4 @@
 * [[Loading VSCode snippets]]
 * [[Lazy loading with lazy.nvim]]
 * [[Enable debug logging]]
+* [[File templates]]
