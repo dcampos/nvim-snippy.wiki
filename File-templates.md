@@ -1,4 +1,4 @@
-This Lua module adds the ability to expand snippets as file templates. Save it as `lua/template.lua`, put your snippets named `<filetype>.snippet` or `<filetype>/<template-name>.snippet` in `~/.config/nvim/templates/` and create a `BufNewFile` `autocmd` to expand it.
+This Lua module adds the ability to expand snippets as file templates. Save it as `lua/template.lua`, put your snippets named `<filetype>.snippet` or `<filetype>/<template-name>.snippet` in `~/.config/nvim/templates/` and create a `BufNewFile` `autocmd` to expand them.
 
 ```lua
 
@@ -35,11 +35,9 @@ end
 
 local function expand()
     local templates = list_templates()
-    if #templates == 0 then
-        return
-    elseif #templates == 1 then
+    if #templates == 1 then
         expand_template(templates[1])
-    else
+    elseif #templates > 1 then
         -- show menu
          vim.ui.select(templates, {
              prompt = 'Select template to expand:',
