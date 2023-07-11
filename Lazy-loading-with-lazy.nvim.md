@@ -13,7 +13,7 @@ change the keys parameter accordingly.
     cmd = { 'SnippyEdit', 'SnippyReload' },
     opts = {
         -- Put your `setup()` parameters here if needed.
-        -- Snippy doesn't require any configuration by default,
+        -- Snippy doesn't require any configuration or setup by default,
         -- so you can remove this `opts = {}` part entirely.
     }
 }
