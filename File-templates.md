@@ -1,4 +1,8 @@
-This Lua module adds the ability to expand snippets as file templates. Save it as `lua/template.lua`, put your snippets named `<filetype>.snippet` or `<filetype>/<template-name>.snippet` in `~/.config/nvim/templates/` and create a `BufNewFile` `autocmd` to expand them.
+Note: there is now a plugin that provides this functionality out of the box: [karamellpelle/nvim-skeletty](https://github.com/karamellpelle/nvim-skeletty).
+
+---
+
+The Lua module below adds the ability to expand snippets as file templates. Save it as `lua/template.lua`, put your snippets named `<filetype>.snippet` or `<filetype>/<template-name>.snippet` in `~/.config/nvim/templates/` and create a `BufNewFile` `autocmd` to expand them.
 
 ```lua
 
