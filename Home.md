@@ -1,5 +1,5 @@
 * [[Mapping examples|Mappings]]
-* [[Useful transforms]]
+* [[Using transforms]]
 * [[Loading VSCode snippets]]
 * [[Lazy loading with lazy.nvim]]
 * [[Enable debug logging]]
