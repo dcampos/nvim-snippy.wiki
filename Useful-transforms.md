@@ -2,7 +2,7 @@ Tabstop transforms can give nice results when used jointly with
 Vimscript/Lua functions.
 
 Let's say we have the following PHP class snippet, which creates a class named
-with the current file's base name, the method `getTableName()` returning its
+based on the current file's base name, the method `getTableName()` returning its
 name in snake case:
 
 ```vim-snippet
