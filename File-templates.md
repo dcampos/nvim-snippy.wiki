@@ -56,7 +56,7 @@ return {
 }
 ```
 
-This is a VimScript `autocmd`, you can convert it to Lua if you want:
+The `autocmd` would look like this in Vimscript:
 
 ```vim
 augroup after_plugin_templates
