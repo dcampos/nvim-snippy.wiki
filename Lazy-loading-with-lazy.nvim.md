@@ -18,3 +18,6 @@ change the keys parameter accordingly.
     }
 }
 ```
+
+Note that lazy loading Snippy shouldn't normally be necessary, as it already tries to lazily load itself as much as possible.
+
