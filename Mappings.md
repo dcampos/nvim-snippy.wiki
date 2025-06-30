@@ -22,3 +22,18 @@ This is also suitable for use with plugin managers like lazy.nvim.
 ## Super-tab like mappings
 
 See the [nvim-cmp wiki](/hrsh7th/nvim-cmp/wiki/Example-mappings#nvim-snippy) for an example of how to do it with cmp.
+
+## Select mode mappings
+
+Mappings created with ':vmap' or mode 'v' apply to both Visual and Select modes, which can potentially interfere with snippet expansion in Select mode. Consider using mode 'x' for Visual-only mappings and mode 's' for Select-only mappings.
+
+### How can I make Backspace work in Select mode?
+
+In Select mode, non-printable characters behave the same as in Visual mode. To make them delete the selection and enter Insert mode, you need to map them accordingly. Here is an example:
+
+```lua
+-- Make C-h, Delete and Backspace delete selection and enter Insert mode
+vim.keymap.set('s', '<BS>', '<c-g>"_c')
+vim.keymap.set('s', '<C-h>', '<c-g>"_c')
+vim.keymap.set('s', '<Delete>', '<c-g>"_c')
+```
