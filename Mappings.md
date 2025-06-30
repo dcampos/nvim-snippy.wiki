@@ -25,7 +25,7 @@ See the [nvim-cmp wiki](/hrsh7th/nvim-cmp/wiki/Example-mappings#nvim-snippy) for
 
 ## Select mode mappings
 
-Mappings created with ':vmap' or mode 'v' apply to both Visual and Select modes, which can potentially interfere with snippet expansion in Select mode. Consider using mode 'x' for Visual-only mappings and mode 's' for Select-only mappings.
+Mappings created with `:vmap` or mode `v` apply to both Visual and Select modes, which can potentially interfere with snippet expansion in Select mode. Consider using mode `x` for Visual-only mappings and mode `s` for Select-only mappings.
 
 ### How can I make Backspace work in Select mode?
 
